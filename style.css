@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+.header {
+    background-color: #99dbf5;
+    padding: 10px;
+    display: flex;
+    
+
+}
+
+a {
+    text-decoration: none;
+    padding:10px;
+    margin:5px;
+    font-family: arial;
+    color: black;
+    font-size: 12px;
+
+}
+
+button {
+    border:1px solid rgb(25, 216, 44)
+}
+
+.box {
+    background-image: url("https://articles-img.sftcdn.net/t_article_cover_m/auto-mapping-folder/sites/3/2019/01/evernote-1280.jpg");
+    background-size:cover;
+    height: 500px;
+    overflow: auto;
+
+}
+#box {
+    width: 35%;
+    height: 80%;
+    
+   color:white;
+    padding: 20px;
+    top:40px;
+    left:40px;
+    margin:10px;
+}
+
+#sign:hover {
+    background-color: #2188b0;
+    color: rgb(0, 0, 0);
+}
+
